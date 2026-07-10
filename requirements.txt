@@ -25,7 +25,7 @@ markdown-it-py==2.2.0
 mdurl==0.1.0
 menuinst==2.2.0
 packaging==24.2
-pip==25.0
+pip==26.1.2
 platformdirs==3.10.0
 pluggy==1.5.0
 pycosat==0.6.6
